@@ -1,1 +1,1 @@
-Welcome to the glmark2 wiki!
+[Known bugs and issues](https://github.com/Miouyouyou/glmark2/wiki/Known-bugs)
